@@ -7,10 +7,8 @@ Give useful products a second life through a centralized, verified, searchable m
 
 ## Live site and repositories
 Replace these placeholders after deploying and pushing your own repositories:
-- Live URL: `https://YOUR-FRONTEND.vercel.app`
-- Server URL: `https://YOUR-SERVER.onrender.com`
-- Client GitHub: `https://github.com/YOUR_USERNAME/bechedaw-client`
-- Server GitHub: `https://github.com/YOUR_USERNAME/bechedaw-server`
+- Live URL: `https://bechedaw-client-three.vercel.app/`
+
 
 **This source bundle is not a deployed site.** Real MongoDB, Stripe, Better Auth and Gemini credentials are required to operate fully.
 
